@@ -1,0 +1,71 @@
+/* Page background */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Main container card */
+.container {
+    width: 300px;
+    padding: 30px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* Heading */
+.container h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+
+/* Common button style */
+.btn {
+    width: 100%;
+    padding: 12px 0;
+    margin: 10px 0;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    color: white;
+    transition: 0.25s;
+}
+
+/* Increment */
+.inc {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+.inc:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,115,255,0.5);
+}
+
+/* Decrement */
+.dec {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+.dec:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(255,67,67,0.5);
+}
+
+/* Reset */
+.reset {
+    background: linear-gradient(135deg, #7F7FD5, #86A8E7, #91EAE4);
+}
+.reset:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(150,150,255,0.5);
+}
